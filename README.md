@@ -34,6 +34,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [ydata-synthetic](https://github.com/ydataai/ydata-synthetic) – GAN-based synthetic data generator for tabular and time-series data.
 - [CTGAN](https://github.com/sdv-dev/CTGAN) – GAN-based framework from SDV for high-quality tabular synthetic data.
 - [Copulas](https://github.com/sdv-dev/Copulas) – Library for modeling multivariate distributions for synthetic data generation.
+- [LocalTwin](https://github.com/jaimecab/LocalTwin) – Generates synthetic data from related tables in a browser or Python CLI and checks foreign keys and column distributions.
 - [Synthetic Data from HuggingFace](https://huggingface.co/docs/transformers/main_classes/text_generation) – LLM-based text generation for domain-specific corpora.
 
 ## Privacy & Compliance–Focused Tools
