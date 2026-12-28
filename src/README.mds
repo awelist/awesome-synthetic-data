@@ -1,41 +1,88 @@
-doc "Awesome Name" {
+doc "Awesome Synthetic Data" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1106325397.svg)](https://doi.org/10.5281/zenodo.19681618) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | > A curated list of tools, models, datasets, and resources for generating, evaluating, and applying synthetic data — artificial data created to augment, protect, or replace real-world datasets for AI, analytics, and research.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Synthetic Data Generators" {
+    | - [SDV (Synthetic Data Vault)](https://github.com/sdv-dev/SDV) – Most popular framework for generating synthetic tabular, relational, and time-series data.
+    | - [Gretel](https://github.com/gretelai/gretel-synthetics) – Tools for privacy-preserving synthetic tabular and text data using ML/DL models.
+    | - [Synthesized.io](https://github.com/synthesized-io/synthesized) – Synthetic tabular data generation with differential privacy.
+    | - [ydata-synthetic](https://github.com/ydataai/ydata-synthetic) – GAN-based synthetic data generator for tabular and time-series data.
+    | - [CTGAN](https://github.com/sdv-dev/CTGAN) – GAN-based framework from SDV for high-quality tabular synthetic data.
+    | - [Copulas](https://github.com/sdv-dev/Copulas) – Library for modeling multivariate distributions for synthetic data generation.
+    | - [Synthetic Data from HuggingFace](https://huggingface.co/docs/transformers/main_classes/text_generation) – LLM-based text generation for domain-specific corpora.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Privacy & Compliance–Focused Tools" {
+    | - [OpenDP SmartNoise](https://github.com/opendp/smartnoise-sdk) – Differential privacy tools for generating and evaluating synthetic data.
+    | - [Mostly AI](https://mostly.ai/) – Commercial platform for privacy-preserving tabular synthetic data.
+    | - [Tonic.ai](https://www.tonic.ai/) – Developer-focused synthetic data tool with privacy constraints.
+    | - [Hazy](https://www.hazy.com/) – Enterprise-grade platform for secure synthetic data pipelines.
+  }
+
+  section "Simulation Engines" {
+    | - [CARLA Simulator](https://github.com/carla-simulator/carla) – Autonomous driving simulator for synthetic sensor data.
+    | - [AirSim](https://github.com/microsoft/AirSim) – Drone, robotics, and autonomous vehicle simulation.
+    | - [NVIDIA Isaac Sim](https://developer.nvidia.com/isaac-sim) – High-fidelity robotics simulation with synthetic data generation.
+    | - [Unreal Engine](https://www.unrealengine.com/) – Popular for synthetic visual datasets in research.
+    | - [Unity Perception](https://github.com/Unity-Technologies/com.unity.perception) – Synthetic computer vision datasets using Unity.
+  }
+
+  section "Image, Video & Multimodal Generators" {
+    | - [Stable Diffusion](https://github.com/Stability-AI/stablediffusion) – Diffusion model for generating synthetic images for CV training.
+    | - [Stable Video Diffusion](https://github.com/Stability-AI/stable-video-diffusion) – Video generation for multimodal synthetic data.
+    | - [Diffusers](https://github.com/huggingface/diffusers) – Library for training/customizing diffusion models for synthetic data use cases.
+    | - [Sora-based Synthetic Data Examples](https://openai.com/sora) – High-fidelity video generation for simulation-like datasets.
+    | - [DreamSim](https://github.com/VectorInstitute/dreamsim) – Framework for generating synthetic ground-truth image similarity datasets.
+    | - [GenAI Synthetic Speech Datasets](https://github.com/topics/synthetic-speech) – Tools and models for generating synthetic audio training data.
+  }
+
+  section "Evaluation & Benchmarking" {
+    | - [RAGAS (for text synthetic evaluation)](https://github.com/explodinggradients/ragas) – Useful when embedding synthetic text into pipelines.
+    | - [Gretel Eval](https://github.com/gretelai/gretel-synthetics) – Built-in evaluation for fidelity, privacy, and memorization.
+    | - [SDMetrics](https://github.com/sdv-dev/SDMetrics) – Quality, fidelity, and statistical similarity metrics for synthetic data.
+    | - [SmartNoise EVAL](https://github.com/opendp/smartnoise-evals) – Differential privacy checks for synthetic datasets.
+    | - [OpenAI Evals (for synthetic datasets)](https://github.com/openai/evals) – LLM-based evaluation framework adaptable to synthetic corpora.
+  }
+
+  section "Datasets" {
+    | - [SDV Demo Data](https://github.com/sdv-dev/SDV/tree/master/datasets) – Starter datasets for synthetic generation experiments.
+    | - [Unity Perception Ground Truth](https://github.com/Unity-Technologies/com.unity.perception) – Pre-labeled computer vision synthetic datasets.
+    | - [CARLA Sample Datasets](https://github.com/carla-simulator/carla) – Autonomous driving simulation datasets.
+    | - [Open Images + Synthetic Variants](https://storage.googleapis.com/openimages/web/index.html) – Real + augmented imagery useful for CV pipelines.
+    | - [HuggingFace Synthetic Corpora](https://huggingface.co/docs/datasets) – Curated synthetic and mixed datasets across domains.
+  }
+
+  section "Learning Resources" {
+    | - [Synthetic Data 101 (SDV)](https://docs.sdv.dev/) – Introductory and advanced tutorials.
+    | - [Gretel Academy](https://docs.gretel.ai/) – Guides on synthetic text, tabular, and privacy.
+    | - [Differential Privacy for Synthetic Data](https://opendp.org/) – Research and practical applications.
+    | - [Unity Perception Tutorials](https://github.com/Unity-Technologies/com.unity.perception) – Building synthetic CV datasets.
+    | - [Autonomous Driving Synthetic Data Guides](https://github.com/carla-simulator/carla) – Tutorials for generating AV-specific data.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome AI](https://github.com/brandonhimpfen/awesome-ai)
+    | - [Awesome Machine Learning](https://github.com/brandonhimpfen/awesome-machine-learning)
+    | - [Awesome AI Research Papers](https://github.com/brandonhimpfen/awesome-ai-research-papers)
+    | - [Awesome AI Infrastructure](https://github.com/brandonhimpfen/awesome-ai-infrastructure)
+    | - [Awesome Computer Vision](https://github.com/brandonhimpfen/awesome-computer-vision)
   }
 
   section "Contribute" {
@@ -45,17 +92,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
